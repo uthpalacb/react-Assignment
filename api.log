@@ -1,0 +1,5 @@
+
+> react-assignment@1.0.0 api
+> node mock-server/server.mjs
+
+Mock employee API running on http://localhost:8081/api/employees

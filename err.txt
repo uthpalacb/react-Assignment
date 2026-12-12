@@ -1,0 +1,14 @@
+[26364:21984:1212/225415.405:ERROR:components\named_mojo_ipc_server\named_mojo_server_endpoint_connector_win.cc:200] Failed to claim pipe name plugin_browser_pipe_Default_; another process may already own it: Access is denied. (0x5)
+[26364:7924:1212/225415.957:WARNING:chrome\browser\edge_pinned_sites\pinned_sites_cache.cc:304] Cache isn't initialized
+[26364:7924:1212/225415.994:INFO:CONSOLE:495] "[vite] connecting...", source: http://localhost:5173/@vite/client (495)
+[26364:7924:1212/225416.007:INFO:CONSOLE:618] "[vite] connected.", source: http://localhost:5173/@vite/client (618)
+[26364:7924:1212/225416.015:INFO:CONSOLE:7330] "[ProtocolLaunch] handler constructed; wiring port events.", source: chrome-extension://ndcpkimcihhghdcddljkfmmjccdmcmof/background.rollup.js (7330)
+[26364:7924:1212/225416.037:INFO:CONSOLE:21551] "%cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold", source: http://localhost:5173/node_modules/.vite/deps/chunk-PJEEZAML.js?v=39e25209 (21551)
+[26364:7924:1212/225416.051:WARNING:chrome\browser\edge_pinned_sites\pinned_sites_cache.cc:304] Cache isn't initialized
+[26364:7924:1212/225416.053:WARNING:chrome\browser\edge_pinned_sites\pinned_sites_cache.cc:304] Cache isn't initialized
+[26364:7924:1212/225416.059:WARNING:chrome\browser\edge_pinned_sites\pinned_sites_cache.cc:304] Cache isn't initialized
+[26364:7924:1212/225416.062:WARNING:chrome\browser\edge_pinned_sites\pinned_sites_cache.cc:304] Cache isn't initialized
+[26364:7924:1212/225416.064:WARNING:chrome\browser\edge_pinned_sites\pinned_sites_cache.cc:304] Cache isn't initialized
+[26364:7924:1212/225416.082:INFO:CONSOLE:4417] "⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.", source: http://localhost:5173/node_modules/.vite/deps/react-router-dom.js?v=39e25209 (4417)
+[26364:7924:1212/225416.082:INFO:CONSOLE:4417] "⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.", source: http://localhost:5173/node_modules/.vite/deps/react-router-dom.js?v=39e25209 (4417)
+[26364:7924:1212/225416.123:WARNING:chrome\browser\edge_pinned_sites\pinned_sites_cache.cc:304] Cache isn't initialized
